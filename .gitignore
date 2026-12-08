@@ -43,3 +43,7 @@ next-env.d.ts
 # firebase
 firebase-debug.log
 firestore-debug.log
+# Keep local environment files private; commit only placeholders
+!.env.example
+!.env.*.example
+.envrc
